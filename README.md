@@ -2,6 +2,9 @@
 
 ![لقطة من البرنامج / Screenshot](shots/overview-ar.png)
 
+**أسئلة يجيبها:** من يمول البحث؟ وكم منه مفتوح الوصول فعلًا؟
+**Questions it answers:** Who funds the research, and how much of it is genuinely open access?
+
 
 تطبيق واحد يعمل بدون إنترنت، مبني من الرسم البياني البحثي لأوبن إير (OpenAIRE Research Graph).
 A single offline app built from the OpenAIRE Research Graph.
@@ -67,3 +70,19 @@ python3 build/build.py   # يكتب app/OpenAIRE-Research-Graph.html
 python3 verify.py        # يعيد الحساب ويقارن بالصفحة
 ```
 الاختبار الذاتي: افتح الملف وأضف `?selftest=1` إلى الرابط. يمر على كل شاشة وكل تحكم وكل تحليل في اللغتين ويكتب تقريراً في الصفحة.
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+# ثم افتح http://localhost:8000/OpenAIRE-Research-Graph.html في المتصفح
+```
+
+نفس الخطوات من شِل: السكربت يبدأ سيرفر محلي على المنفذ 8000 (غيّره بـ `PORT=9000 bash run.sh`).
+
+```bash
+bash run.sh
+# then open http://localhost:8000/OpenAIRE-Research-Graph.html in the browser
+```
+
+The same steps from a shell: the script starts a local server on port 8000 (change it with `PORT=9000 bash run.sh`).
