@@ -1,5 +1,8 @@
 # أوبن إير — خريطة البحث العلمي · OpenAIRE research graph
 
+![لقطة من البرنامج / Screenshot](shots/overview-ar.png)
+
+
 تطبيق واحد يعمل بدون إنترنت، مبني من الرسم البياني البحثي لأوبن إير (OpenAIRE Research Graph).
 A single offline app built from the OpenAIRE Research Graph.
 
